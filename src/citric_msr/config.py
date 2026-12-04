@@ -41,7 +41,7 @@ class MsrConfig:
     """网络层重试的起始退避（秒），每次翻倍。"""
 
     proxy: str | None = field(default=None, repr=False)
-    """显式代理，例如 ``http://127.0.0.1:17890``；``None`` 时交给 curl / 环境变量。
+    """显式代理，例如 ``http://127.0.0.1:7890``；``None`` 时交给 curl / 环境变量。
 
     ``repr`` 里不显示，避免把代理地址里的账号密码打进日志。
     """
