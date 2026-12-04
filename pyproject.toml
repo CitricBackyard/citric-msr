@@ -1,7 +1,7 @@
 [project]
 name = "citric-msr"
 version = "0.1.0"
-description = "Async, typed Python client for the Monster Siren (塞壬唱片) API"
+description = "Async, typed Python client for the Monster Siren Records (MSR) API"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

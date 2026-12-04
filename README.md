@@ -1,20 +1,23 @@
 # Citric MSR
 
-塞壬唱片（Monster Siren）web API 的异步 Python 客户端。基于 `curl-cffi`，返回接口
-`data` 并用 `TypedDict` 标注类型；不需要登录，也不读写用户目录。
+An async, typed Python client for the Monster Siren Records (MSR) web API.
+It is built on `curl-cffi`, returns the API's raw `data` payloads with
+`TypedDict` annotations, and does not require a login or touch user
+configuration. The `MSR` in `citric-msr` stands for Monster Siren Records.
 
-- Python 3.12+，运行时只依赖 `curl-cffi`
-- 覆盖站点在用的 12 个数据接口
-- 新闻与搜索带游标翻页迭代器，歌词返回原样 LRC 文本
-- 面向服务端、桌面端或脚本（API 没有 CORS 头）
+- Python 3.12+
+- Only runtime dependency: `curl-cffi`
+- Covers the 12 data endpoints used by the site
+- Cursor iterators for news and search; raw LRC lyrics
+- Intended for servers, desktop apps, and scripts (the API has no CORS headers)
 
-## 安装
+## Installation
 
 ```bash
 uv add "citric-msr @ git+https://github.com/CitricBackyard/citric-msr.git"
 ```
 
-## 快速上手
+## Quick start
 
 ```python
 import asyncio
@@ -36,28 +39,35 @@ async def main() -> None:
 asyncio.run(main())
 ```
 
-返回值是接口的 `data`，运行时就是普通 `dict`；`artistes` / `artists` 两套拼写按接口
-原样保留。需要未封装的路由时用 `await client.request("/api/...", params={...})`。
+Methods return the API envelope's `data` field. At runtime it is a plain
+`dict`; field names keep the API's spelling, including both `artistes` and
+`artists`. For an unwrapped route, call
+`await client.request("/api/...", params={...})`.
 
-## 接口
+## API
 
-| 分类 | 方法 |
+| Group | Methods |
 | --- | --- |
-| 专辑 / 歌曲 | `get_albums`、`get_album_info`、`get_album_detail`、`get_songs`、`get_song`、`get_song_url` |
-| 新闻 / 推荐 | `get_news`、`iter_news`、`get_news_detail`、`get_recommends`、`get_fontset` |
-| 搜索 | `search`、`search_albums`、`search_news`、`iter_search_albums`、`iter_search_news` |
-| 歌词 / 低层 | `get_lyrics`、`request` |
+| Albums / songs | `get_albums`, `get_album_info`, `get_album_detail`, `get_songs`, `get_song`, `get_song_url` |
+| News / recommendations | `get_news`, `iter_news`, `get_news_detail`, `get_recommends`, `get_fontset` |
+| Search | `search`, `search_albums`, `search_news`, `iter_search_albums`, `iter_search_news` |
+| Lyrics / low level | `get_lyrics`, `request` |
 
-完整签名、配置和错误说明见 [docs/guide.md](docs/guide.md)。
+See [docs/guide.md](docs/guide.md) for full signatures, configuration, and
+error handling.
 
-## 注意
+## Notes
 
-- `sourceUrl` 是带过期时间的签名 URL，播放或下载前重新取一次。
-- `mvUrl` / `mvCoverUrl` 在当前数据里恒为 `null`，字段保留是为了接口兼容。
-- Windows 默认 Proactor 事件循环下 `curl-cffi` 会打一条 `CurlCffiWarning`，功能正常。
-- 接口没有鉴权，不需要 cookie；登录相关功能走站点自己的 `hg_web_sdk`，不在本库范围内。
+- `sourceUrl` is a signed CDN URL with a short lifetime. Fetch the song again
+  before playing or downloading it.
+- `mvUrl` and `mvCoverUrl` are always `null` in the current data. The fields
+  are kept for API compatibility.
+- On Windows, `curl-cffi` emits a `CurlCffiWarning` under the default Proactor
+  event loop. It is harmless.
+- The API has no authentication, so no cookies are needed. Login-related
+  features are handled by the site's own `hg_web_sdk` and are out of scope.
 
-## 开发
+## Development
 
 ```bash
 uv sync
@@ -67,17 +77,31 @@ uv run ty check
 uv run pytest
 ```
 
-真实网络测试默认跳过，需要时设 `CITRIC_MSR_LIVE=1`：
+Live network tests are skipped by default. Enable them with
+`CITRIC_MSR_LIVE=1`:
 
 ```bash
 CITRIC_MSR_LIVE=1 uv run pytest -m live --no-cov
 ```
 
-## 文档
+## Docs
 
-- [使用指南](docs/guide.md)：方法细节、分页、类型与测试
-- [API 调查](docs/research/api.md)：12 个接口的字段、错误码、分页与媒体 URL 事实
+- [Usage guide](docs/guide.md): methods, pagination, types, and tests
+- [API investigation](docs/research/api.md): endpoint fields, error codes,
+  pagination, and media URL behavior
+
+## Copyright and disclaimer
+
+Monster Siren Records and all music, artwork, text, and other content served
+by https://monster-siren.hypergryph.com are the property of Shanghai Hypergryph
+Network Technology Co., Ltd. and/or their respective rights holders. This
+project is an unofficial client, is not affiliated with or endorsed by
+Hypergryph, and does not redistribute any of that content. Use it at your own risk and comply with
+the source site's terms.
+
+The MIT license applies to this client only; it does not grant any rights to
+the fetched content.
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。
+MIT, see [LICENSE](LICENSE).
