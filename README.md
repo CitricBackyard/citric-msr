@@ -76,7 +76,7 @@ CITRIC_MSR_LIVE=1 uv run pytest -m live --no-cov
 ## 文档
 
 - [使用指南](docs/guide.md)：方法细节、分页、类型与测试
-- [API 调查](docs/api.md)：12 个接口的字段、错误码、分页与媒体 URL 事实
+- [API 调查](docs/research/api.md)：12 个接口的字段、错误码、分页与媒体 URL 事实
 
 ## License
 
