@@ -1,0 +1,24 @@
+{
+  "code": 0,
+  "msg": "",
+  "data": {
+    "albums": {
+      "list": [
+        {
+          "cid": "2450",
+          "name": "孤星OST",
+          "belong": "arknights",
+          "coverUrl": "https://web.hycdn.cn/siren/pic/20230508/8f7be68ffa9dea9da961df0997466617.jpg",
+          "artistes": [
+            "塞壬唱片-MSR"
+          ]
+        }
+      ],
+      "end": true
+    },
+    "news": {
+      "list": [],
+      "end": true
+    }
+  }
+}

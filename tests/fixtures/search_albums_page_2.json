@@ -1,0 +1,99 @@
+{
+  "code": 0,
+  "msg": "",
+  "data": {
+    "list": [
+      {
+        "cid": "4596",
+        "name": "矢量突破拟生态OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260929/b6b48b83c8d2e7b444b0847c72ee49c7.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "1014",
+        "name": "月明人间",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260924/e5e0325a016972b56f74de5554e814a2.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "0232",
+        "name": "逐影集趣ost",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260921/b75d27f545fc6c927e57fd7897cb87c4.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "7760",
+        "name": "月行水上",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260903/b4bb15f9fff96de637233ebd69855b4e.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "6655",
+        "name": "Summer Calling",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260814/bd5609337e5947f5ecc71539b0edd43c.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "9371",
+        "name": "奇象巡展OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260809/f069159d47dcb5d01c81e907259c95d1.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "8928",
+        "name": " 直到大地变成一颗酸橙OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260803/e5da71a705c8280720562f2bf8e03cf6.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "3883",
+        "name": "Every Road is a Yes",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260731/99e3c94282aa133e9b7927ed1838c24c.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "5197",
+        "name": "酸橙色信笺",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260728/0a9efb0a9d68fda46d6dda2e9061fc53.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "4506",
+        "name": "女士的游戏",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20260720/40446e26a25f7bd753647185ae306001.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      }
+    ],
+    "end": false
+  }
+}

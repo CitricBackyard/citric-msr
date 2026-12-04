@@ -1,0 +1,99 @@
+{
+  "code": 0,
+  "msg": "",
+  "data": {
+    "list": [
+      {
+        "cid": "0226",
+        "name": "星星不愿入睡OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261203/e6144149923a7ae7f55d1a69f6ddcceb.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "7754",
+        "name": "午夜钟敲十三下",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261201/98f543dac7da9f7464ca042ca528f0be.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "5182",
+        "name": "卫戍协议：规程OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261109/670a1ab61b8a83fdf6e0364daa3ef14d.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "9369",
+        "name": "时间啊，向前！",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261102/a0f25b1287570bfe96872019183b8edd.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "3870",
+        "name": " [classified]entity.dominion.turmoil",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261030/819b84390a907c3af721589fe253daa0.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "1005",
+        "name": "Тысячу лет спустя",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261030/229a3ee4bb19452db2d7944461d51656.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "2431",
+        "name": "A Necessary Message",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261029/c0f971a819437b6bc4e305d51673a485.png",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "6648",
+        "name": "视相博物馆：演化",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261024/70f8d9d1e53a49e4c200f2aac8217743.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "8913",
+        "name": "昨日海OST",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261010/ab46323f8b0d4580e34b61c837851cc7.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      },
+      {
+        "cid": "0227",
+        "name": "大地之盐",
+        "belong": "arknights",
+        "coverUrl": "https://web.hycdn.cn/siren/pic/20261008/ee50cf996aa41b8f7b7af37679b2b114.jpg",
+        "artistes": [
+          "塞壬唱片-MSR"
+        ]
+      }
+    ],
+    "end": false
+  }
+}

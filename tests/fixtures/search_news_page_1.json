@@ -1,0 +1,69 @@
+{
+  "code": 0,
+  "msg": "",
+  "data": {
+    "list": [
+      {
+        "cid": "578838",
+        "title": "#EMPEROR",
+        "cate": 8,
+        "date": "2023-01-22"
+      },
+      {
+        "cid": "027722",
+        "title": "「Spark for Dream」正式上架",
+        "cate": 1,
+        "date": "2022-02-15"
+      },
+      {
+        "cid": "605969",
+        "title": "「Silver Lining」正式上架",
+        "cate": 1,
+        "date": "2022-01-03"
+      },
+      {
+        "cid": "114098",
+        "title": "「Melting White」正式上架",
+        "cate": 1,
+        "date": "2021-12-24"
+      },
+      {
+        "cid": "863547",
+        "title": "「Heal the World」正式上架",
+        "cate": 1,
+        "date": "2021-12-21"
+      },
+      {
+        "cid": "336210",
+        "title": "「Field in the Light」正式上架",
+        "cate": 1,
+        "date": "2021-11-02"
+      },
+      {
+        "cid": "241302",
+        "title": "「Bridge to the Dawn」正式上架",
+        "cate": 1,
+        "date": "2021-10-15"
+      },
+      {
+        "cid": "578833",
+        "title": "#EMPEROR",
+        "cate": 8,
+        "date": "2021-09-27"
+      },
+      {
+        "cid": "027725",
+        "title": "「Across the wind」正式上架",
+        "cate": 1,
+        "date": "2021-08-03"
+      },
+      {
+        "cid": "114090",
+        "title": "「Keep the torch」正式上架",
+        "cate": 1,
+        "date": "2021-07-02"
+      }
+    ],
+    "end": false
+  }
+}

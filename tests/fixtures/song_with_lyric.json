@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "msg": "",
+  "data": {
+    "cid": "697679",
+    "name": "午夜钟敲十三下",
+    "albumCid": "7754",
+    "sourceUrl": "https://res01.hycdn.cn/e1af3255ecabef3e5708c17a8d18b826/6B12F381/siren/audio/20261201/99b1b7591b8bdcdc3bd83e2a2ec94aab.wav",
+    "lyricUrl": "https://web.hycdn.cn/siren/lyric/20261201/500f9d1b11f9198639ba9a33a05850c2.lrc",
+    "mvUrl": null,
+    "mvCoverUrl": null,
+    "artists": [
+      "塞壬唱片-MSR"
+    ]
+  }
+}
