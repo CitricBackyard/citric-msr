@@ -341,7 +341,7 @@
 
 ## 数据结构
 
-实现见 [`src/citric_msr/types`](../src/citric_msr/types)：全部是必填的 `TypedDict`，
+实现见 [`src/citric_msr/types`](../../src/citric_msr/types)：全部是必填的 `TypedDict`，
 运行时就是普通 `dict`，字段原样保留，不做运行时校验。字段名、可空性以本文各接口小节
 为准。
 
