@@ -212,7 +212,7 @@
   "cid": "953931",
   "name": "Whisper a Secret to Me (Instrumental)",
   "albumCid": "0226",
-  "sourceUrl": "https://res01.hycdn.cn/3c5d.../6B12F378/siren/audio/20261203/fe35....wav",
+  "sourceUrl": "https://res01.hycdn.cn/<auth>/<expiry>/siren/audio/...wav",
   "lyricUrl": null,
   "mvUrl": null,
   "mvCoverUrl": null,

@@ -78,11 +78,11 @@ def test_proxy_empty_string_becomes_none():
 
 
 def test_proxy_is_hidden_from_repr():
-    config = MsrConfig(proxy="http://user:secret@127.0.0.1:7890")
+    config = MsrConfig(proxy="http://proxy-user:placeholder@127.0.0.1:7890")
 
-    assert config.proxy == "http://user:secret@127.0.0.1:7890"
+    assert config.proxy == "http://proxy-user:placeholder@127.0.0.1:7890"
     assert "127.0.0.1" not in repr(config)
-    assert "secret" not in repr(config)
+    assert "placeholder" not in repr(config)
 
 
 def test_verify_must_be_bool():
